@@ -91,11 +91,11 @@
 ## ✍️ 最近在写
 
 <!-- BLOG-POST-LIST:START -->
-- <code>11-28</code> [为什么半夜关灯把手机亮度拉到最低，眼睛反而越来越疼？苹果死扛 8 年终于悄悄加了一个开关](https://xiaobox.github.io/p/2026-11-28-wei-shen-me-ban-ye-guan-deng-ba-shou-ji-liang-du-la-dao-zui/)
-- <code>11-27</code> [为什么两千块的蓝牙耳机连电脑听歌好好的，一开视频会议，音质瞬间糊成座机？](https://xiaobox.github.io/p/2026-11-27-wei-shen-me-liang-qian-kuai-de-lan-ya-er-ji-lian-dian-nao-ti/)
-- <code>11-26</code> [为什么歌单开「随机播放」总在循环那几首？乔布斯当年为了哄你，亲自把算法改假了](https://xiaobox.github.io/p/2026-11-26-wei-shen-me-ge-dan-kai-sui-ji-bo-fang-zong-zai-xun-huan-na-j/)
-- <code>11-25</code> [一首 1989 年的流行歌，只要在笔记本旁边外放，就能把周围的电脑集体震蓝屏](https://xiaobox.github.io/p/2026-11-25-yi-shou-1989-nian-de-liu-xing-ge-zhi-yao-zai-bi-ji-ben-pang/)
-- <code>11-21</code> [手机用完顺手「上滑清后台」？这个习惯，既不会让手机变快也不会省电](https://xiaobox.github.io/p/2026-11-21-shou-ji-yong-wan-shun-shou-shang-hua-qing-hou-tai-zhe-ge-xi/)
+- <code>12-12</code> [为什么 iPhone 取景框里拍人挺好看，点进相册等一秒，脸突然就黑了？](https://xiaobox.github.io/p/2026-12-12-wei-shen-me-iphone-qu-jing-kuang-li-pai-ren-ting-hao-kan-dia/)
+- <code>12-11</code> [为什么你排好版的 Word 发给别人打开，字体全变、页数还多出一页？](https://xiaobox.github.io/p/2026-12-11-wei-shen-me-ni-pai-hao-ban-de-word-fa-gei-bie-ren-da-kai-zi/)
+- <code>12-09</code> [我用 Nano Banana 3 和 GPT Image 2.6 跑了 47 张图](https://xiaobox.github.io/p/2026-12-09-wo-yong-nano-banana-3-he-gpt-image-2-6-pao-le-47-zhang-tu/)
+- <code>12-06</code> [Markdown 转 PDF 别再装 4 个 G 的 LaTeX 了，这个 9MB 的 Rust 工具我实测了一遍](https://xiaobox.github.io/p/2026-12-06-markdown-zhuan-pdf-bie-zai-zhuang-4-ge-g-de-latex-liao-zhe-g/)
+- <code>12-03</code> [听说大模型把 RSA 破解了，连 NSA 和八大科技巨头都急了，网银和互联网加密真要塌了吗？](https://xiaobox.github.io/p/2026-12-03-ting-shuo-da-mo-xing-ba-rsa-po-jie-le-lian-nsa-he-ba-da-ke-j/)
 
 <!-- BLOG-POST-LIST:END -->
 
